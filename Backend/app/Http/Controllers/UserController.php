@@ -37,4 +37,25 @@ class UserController extends Controller
             'user' => $user
         ]);
     }
+
+    public function editProfile(Request $request)
+    {
+        $user = User::find($request->id);
+
+        if (!$user) {
+            return response()->json([
+                'message' => 'User not found'
+            ], 404);
+        }
+
+        $user->name = $request->name;
+        $user->email = $request->email;
+
+        $user->save();  
+
+        return response()->json([
+            'message' => 'Profile updated successfully',
+            'user' => $user
+        ]);
+    }
 }

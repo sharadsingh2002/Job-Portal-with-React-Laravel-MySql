@@ -8,6 +8,7 @@ import CreateJob from './Components/CreateJob';
 import JobsPage from './Components/JobsPage';
 import Profile from './Components/Profile';
 import Company from './Components/Company';
+import JobEdit from './Components/JobEdit';
 
 function App() {
   return (
@@ -19,8 +20,9 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path='/createJob' element={<CreateJob />} />
         <Route path='/jobs' element={<JobsPage />} />
-        <Route path='/profile' element={<Profile/>}/>
-        <Route path='/company' element={<Company/>}/>
+        <Route path='/profile' element={<Profile />} />
+        <Route path='/company' element={<Company />} />
+        <Route path='/job-edit' element={<JobEdit />} />
 
         <Route path="/dashboard" element={
           <ProtectedRoute>

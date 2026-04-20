@@ -32,7 +32,6 @@ class CreateJobController extends Controller
 
     public function jobs()
     {
-
         $jobs = CreateJob::latest()->get();
         return response()->json($jobs);
     }
@@ -46,4 +45,6 @@ class CreateJobController extends Controller
 
         return response()->json($companies);
     }
+
+
 }
